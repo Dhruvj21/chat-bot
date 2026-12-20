@@ -1,3 +1,7 @@
 docs/
 index.json
 __pycache__/
+results*.json
+report.html
+questions.csv
+questions.example.csv
